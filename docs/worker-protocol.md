@@ -24,7 +24,6 @@
 | `latent` | 否 | 用一个已有的 latent 恢复解码，不再跑 DiT |
 | `regenerate_of` | 否 | 本任务是哪个任务的重做 |
 | `vae_chunked` | 否 | 分块流式 VAE 解码（默认开；关掉用于和整段解码对比） |
-| `fail_vae` | 否 | 故障注入：latent 落盘后让 VAE 阶段失败 |
 
 ## 控制目录
 
@@ -120,8 +119,7 @@ v0.1.4 起（引擎提交 `57231c0`），trace 还能回答「这次到底跑了
 | `consistent_fallbacks` | 一致模式选中的算法跑不了某次调用的形状、退回启发式首答的次数 |
 
 两份 trace 的 `matmul` / `nvfp4` 行只要有一个字不同，就是同一形状跑了不同算法；两次运行的输出
-是否因此不同，取决于那两个算法在这一个形状上是否舍入相同。比对工具：
-`runs/worker/concurrency/plan-diff.py <trace.jsonl> …`。
+是否因此不同，取决于那两个算法在这一个形状上是否舍入相同。
 
 ## 取消
 

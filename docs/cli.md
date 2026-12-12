@@ -40,7 +40,6 @@ haishen --help
 | `--consistent` | **开（v0.1.4 默认）** | v0.1.3 的拼写，含义不变：GEMM 走启发式命名的算法，不做计时选优。v0.1.4 起不带标志就是这个行为，显式给出仍然接受 |
 | `--reuse-projections` | 关 | 末层让 `projected` 复用 `qkv` 的显存 |
 | `--fail-vae` | 关 | 故障注入：latent 落盘后让 VAE 阶段失败（恢复测试用） |
-| `--fixture PATH` / `--fixture-out PATH` / `--block-only` / `--teacher-force` | 关 | 单步算术误差定位用 |
 | `--repeat N` | 1 | 一次进程内渲染 N 次 |
 
 ## t1

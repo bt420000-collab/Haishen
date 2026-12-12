@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haishen"
+version = "0.1.8"
+description = "A Python interface to the Haishen media inference engine"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Haishen Community License 1.0" }
+
+[project.optional-dependencies]
+# Reading a shot back as arrays needs numpy; everything else does not.
+media = ["numpy>=1.23"]
+
+[tool.setuptools.packages.find]
+include = ["haishen*"]

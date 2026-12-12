@@ -1,5 +1,7 @@
 # Haishen 海神
 
+**让海螺飞起来。**
+
 **Make Hailuo Fly.**
 
 Haishen 是独立的 MiniMax H3 Windows x64/CUDA 推理引擎。支持文生音视频、首尾帧和图片或视频参考，可通过 CLI 或常驻 Worker 调用。

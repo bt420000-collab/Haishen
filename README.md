@@ -1,5 +1,7 @@
 # Haishen 海神
 
+![海神引擎宣传海报](assets/haishen-cover.webp)
+
 **让海螺飞起来。**
 
 **Make Hailuo Fly.**
